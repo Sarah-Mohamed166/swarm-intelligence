@@ -233,8 +233,4 @@ jupyter notebook swarm_intelligence_project.ipynb
 
 *"Collective intelligence emerges from the simplest rules."*
 
----
-
-⭐ If this project helped you understand swarm intelligence, consider giving it a star!
-
 </div>
