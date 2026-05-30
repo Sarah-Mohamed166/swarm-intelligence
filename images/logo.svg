@@ -1,0 +1,69 @@
+<svg width="500" height="520" viewBox="0 0 500 520" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Swarm Intelligence Logo</title>
+  <desc>Logo showing bee swarm agents and genetic algorithm evolution on white background</desc>
+
+  <rect width="500" height="520" fill="white"/>
+
+  <ellipse cx="250" cy="300" rx="210" ry="68" fill="#F59E0B" opacity="0.15"/>
+  <ellipse cx="250" cy="291" rx="183" ry="58" fill="#F59E0B" opacity="0.18"/>
+  <ellipse cx="250" cy="283" rx="157" ry="49" fill="#FBBF24" opacity="0.22"/>
+  <ellipse cx="250" cy="276" rx="132" ry="41" fill="#F97316" opacity="0.26"/>
+  <ellipse cx="250" cy="270" rx="109" ry="33" fill="#EF4444" opacity="0.32"/>
+  <ellipse cx="250" cy="265" rx="87"  ry="26" fill="#DC2626" opacity="0.40"/>
+  <ellipse cx="250" cy="261" rx="67"  ry="20" fill="#B91C1C" opacity="0.55"/>
+  <ellipse cx="250" cy="258" rx="48"  ry="14" fill="#991B1B" opacity="0.70"/>
+  <ellipse cx="250" cy="255" rx="30"  ry="9"  fill="#7F1D1D" opacity="0.85"/>
+  <ellipse cx="250" cy="254" rx="14"  ry="4"  fill="#450A0A"/>
+
+  <circle cx="250" cy="160" r="5" fill="#7C3AED"/>
+
+  <circle cx="185" cy="272" r="5" fill="#F59E0B" opacity="0.9"/>
+  <circle cx="315" cy="270" r="5" fill="#F59E0B" opacity="0.9"/>
+  <circle cx="160" cy="285" r="4" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="340" cy="282" r="4" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="200" cy="262" r="4" fill="#F97316" opacity="0.8"/>
+  <circle cx="300" cy="260" r="4" fill="#F97316" opacity="0.8"/>
+  <circle cx="230" cy="253" r="4" fill="#EF4444" opacity="0.8"/>
+  <circle cx="270" cy="252" r="4" fill="#EF4444" opacity="0.8"/>
+
+  <circle cx="250" cy="178" r="4" fill="white" opacity="0.9"/>
+  <circle cx="249" cy="200" r="4" fill="white" opacity="0.85"/>
+  <circle cx="247" cy="220" r="4" fill="white" opacity="0.8"/>
+  <circle cx="244" cy="236" r="4" fill="white" opacity="0.75"/>
+  <circle cx="250" cy="254" r="5" fill="#7C3AED"/>
+
+  <path d="M75 110 Q85 125 75 140 Q65 155 75 170 Q85 185 75 200 Q65 215 75 230" fill="none" stroke="#7C3AED" stroke-width="2.5"/>
+  <path d="M105 110 Q95 125 105 140 Q115 155 105 170 Q95 185 105 200 Q115 215 105 230" fill="none" stroke="#7C3AED" stroke-width="2.5"/>
+  <line x1="75" y1="110" x2="105" y2="110" stroke="#A78BFA" stroke-width="1.5"/>
+  <line x1="75" y1="130" x2="105" y2="130" stroke="#A78BFA" stroke-width="1.5"/>
+  <line x1="75" y1="155" x2="105" y2="155" stroke="#A78BFA" stroke-width="1.5"/>
+  <line x1="75" y1="178" x2="105" y2="178" stroke="#A78BFA" stroke-width="1.5"/>
+  <line x1="75" y1="200" x2="105" y2="200" stroke="#A78BFA" stroke-width="1.5"/>
+  <line x1="75" y1="225" x2="105" y2="225" stroke="#A78BFA" stroke-width="1.5"/>
+
+  <path d="M395 230 L430 190 L420 195 M430 190 L425 205" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="395" cy="230" r="4" fill="#EF4444"/>
+  <circle cx="407" cy="218" r="4" fill="#F97316"/>
+  <circle cx="418" cy="205" r="4" fill="#FBBF24"/>
+  <circle cx="430" cy="190" r="5" fill="#10B981"/>
+  <text x="435" y="185" font-family="monospace" font-size="10" fill="#10B981" opacity="0.7">min</text>
+
+  <circle cx="210" cy="115" r="8" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="250" cy="90"  r="8" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="290" cy="115" r="8" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <line x1="210" y1="115" x2="250" y2="90"  stroke="#FBBF24" stroke-width="1.5"/>
+  <line x1="250" y1="90"  x2="290" y2="115" stroke="#FBBF24" stroke-width="1.5"/>
+  <line x1="210" y1="115" x2="290" y2="115" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <path d="M140 140 L143 150 L140 160 L137 150 Z" fill="#F59E0B" opacity="0.7"/>
+  <path d="M360 140 L363 150 L360 160 L357 150 Z" fill="#7C3AED" opacity="0.7"/>
+
+  <text x="250" y="400" text-anchor="middle"
+        font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="30" font-weight="900" fill="#1F2937" letter-spacing="-0.5">SWARM</text>
+  <text x="250" y="432" text-anchor="middle"
+        font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="700" fill="#7C3AED" letter-spacing="1">INTELLIGENCE</text>
+  <text x="250" y="458" text-anchor="middle"
+        font-family="monospace" font-size="11" fill="#6B7280" letter-spacing="0.5">ABC  &#183;  Genetic Algorithm  &#183;  Webots</text>
+</svg>
